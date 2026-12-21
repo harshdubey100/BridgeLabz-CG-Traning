@@ -11,11 +11,8 @@ All Questions are in questions-> [questions](questions) text file.
 On this day I solved Q-9 to Q-12
 
 9. Smart_Thermostat_Seasonal_Energy_Mode_Selector -> [Smart_Thermostat_Seasonal_Energy_Mode_Selector.java](Smart_Thermostat_Seasonal_Energy_Mode_Selector.java)
-
 10. Combined_Access_Rights_Checker -> [Combined_Access_Rights_Checker.java](Combined_Access_Rights_Checker.java)
-
 11. University_Ending_Score_and_Honors_Standing_Converter -> [University_Ending_Score_and_Honors_Standing_Converter.java](University_Ending_Score_and_Honors_Standing_Converter.java)
-
 12. Water_Supply_Meter_Tiered_Commercial_Bill -> [Water_Supply_Meter_Tiered_Commercial_Bill.java](Water_Supply_Meter_Tiered_Commercial_Bill.java)
 
 
@@ -38,6 +35,7 @@ On this day I solved Q-5 to Q-8
 
 All Questions are in questions-> [questions](questions) text file.
 On this day I solved Q-1 to Q-4
+
 1. question_1 -> [question_1.java](question_1.java)
 2. question_2 -> [question_2.java](question_2.java)
 3. question_3 -> [question_3.java](question_3.java)
