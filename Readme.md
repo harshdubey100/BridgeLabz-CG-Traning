@@ -26,6 +26,7 @@ On this day I solved Q-9 to Q-12
 
 All Questions are in questions-> [questions](questions) text file.
 On this day I solved Q-5 to Q-8
+
 5. Hotel_Room_Tariff_With_Season -> [Hotel_Room_Tariff_With_Season.java](Hotel_Room_Tariff_With_Season.java)
 6. Quadratic_Equation_Roots_Nature_and_Value_Finder -> [Quadratic_Equation_Roots_Nature_and_Value_Finder.java](Quadratic_Equation_Roots_Nature_and_Value_Finder.java)
 7. Three_Factor_Loan_Approval_Risk_Tier_Screener -> [Three_Factor_Loan_Approval_Risk_Tier_Screener.java](Three_Factor_Loan_Approval_Risk_Tier_Screener.java)
