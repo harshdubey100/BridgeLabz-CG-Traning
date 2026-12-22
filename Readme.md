@@ -4,6 +4,21 @@
 
 
 
+
+#### DAY : 21-12-2026
+
+All Questions are in questions-> [questions](questions) text file.
+
+On this day I solved Q-13 to Q-15
+
+13. Exact_Change_Coin_and_Note_Minimum_Breakdown -> [Exact_Change_Coin_and_Note_Minimum_Breakdown.java](Exact_Change_Coin_and_Note_Minimum_Breakdown.java)
+14. Train_Arrival_24_Hour_Time_Addition_With_Day_Wrap ->[Train_Arrival_24_Hour_Time_Addition_With_Day_Wrap.java](Train_Arrival_24_Hour_Time_Addition_With_Day_Wrap.java)
+15. Parcel_Delivery_Priority_Lane_Score_Assigner -> [Parcel_Delivery_Priority_Lane_Score_Assigner.java](Parcel_Delivery_Priority_Lane_Score_Assigner.java)
+
+
+
+
+
 #### DAY : 21-12-2026
 
 All Questions are in questions-> [questions](questions) text file. 
@@ -16,7 +31,13 @@ On this day I solved Q-9 to Q-12
 12. Water_Supply_Meter_Tiered_Commercial_Bill -> [Water_Supply_Meter_Tiered_Commercial_Bill.java](Water_Supply_Meter_Tiered_Commercial_Bill.java)
 
 
+
+
+
 #### DAY : 20-12-2026 --- SUNDAY
+
+
+
 
 
 #### DAY : 19-12-2026
@@ -28,6 +49,8 @@ On this day I solved Q-5 to Q-8
 6. Quadratic_Equation_Roots_Nature_and_Value_Finder -> [Quadratic_Equation_Roots_Nature_and_Value_Finder.java](Quadratic_Equation_Roots_Nature_and_Value_Finder.java)
 7. Three_Factor_Loan_Approval_Risk_Tier_Screener -> [Three_Factor_Loan_Approval_Risk_Tier_Screener.java](Three_Factor_Loan_Approval_Risk_Tier_Screener.java)
 8. Warehouse_Four_Corner_Overlap_Rectangle_Checker -> [Warehouse_Four_Corner_Overlap_Rectangle_Checker.java](Warehouse_Four_Corner_Overlap_Rectangle_Checker.java)
+
+
 
 
 

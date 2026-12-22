@@ -233,3 +233,55 @@ Q-12: Water Supply Meter Tiered Commercial Bill
       Usage: 65 kL
       Sample Output
       Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
+
+Q-13. Exact Change Coin & Note Minimum Breakdown
+      Scenario
+      At Central Metro Vending, customers insert large notes and expect exact change in the fewest Indian notes/coins
+      from Rs 500, 200, 100, 50, 20, 10, 5, 2, and 1.
+      Compute change owed when a passenger pays Rs 2000 for a Rs 637 ticket and display the count of each note and coin handed back.
+      1. Change Owed: Paid amount minus ticket fare.
+      2. Greedy Division: Divide and take remainder sequentially from Rs 500 down to Re 1.
+      Problem Requirement
+      Calculate exact change from Rs 2000 minus Rs 637 broken into standard Rupee denominations.
+      Sample Input
+
+      Paid: Rs 2000 | Ticket Fare: Rs 637
+      Sample Output
+
+      Change Owed: Rs 1363
+      500x2 | 200x1 | 100x1 | 50x1 | 10x1 | 2x1 | 1x1
+
+Q-14. Train Arrival 24-Hour Time Addition With Day Wrap
+      Scenario
+      Station announcer Meera adds a train's travel duration (in minutes) onto its departure time (24-hour HH and MM)
+      to announce the exact arrival clock time and note how many days later it arrives.
+      Starting at 22:45 with a 195-minute journey, compute exact arrival day offset and HH:MM.
+      1. Convert to Total Minutes: (hour * 60 + minute) + duration.
+      2. Wrap Days: Days ahead = total / 1440; remaining minutes split back into HH and MM.
+      Problem Requirement
+      Add travel minutes onto a 24-hour departure time and compute arrival time and day rollover.
+      Sample Input
+
+      Departure: 22:45 | Travel Duration: 195 minutes
+      Sample Output
+
+      Arrival Time: 02:00 (+1 day)
+
+Q-15. Parcel Delivery Priority Lane Score Assigner
+      Scenario
+      Before morning dispatch, supervisor Rakesh computes a simple numeric priority rating: fragile adds +40 points,
+      perishable adds +50 points, express adds +30 points, and distance over 200 km adds +20 points.
+      Ratings >= 80 label 'Tier-1 Urgent', 40-79 label 'Tier-2 Fast', and <40 label 'Tier-3 Standard'.
+      Evaluate a fragile, express, 250 km parcel (non-perishable) and print its score and label.
+      1. Additive Points: Fragile (+40), Perishable (+50), Express (+30), Distance > 200 km (+20).
+      2. Tiers: >=80 Urgent, >=40 Fast, <40 Standard.
+      Problem Requirement
+      Sum conditional priority points for a shipment and assign its urgency tier.
+      Sample Input
+
+      Fragile: Yes | Perishable: No | Express: Yes | Distance: 250 km
+      Sample Output
+
+      Priority Score: 90 | Tier: Tier-1 Urgent
+
+
