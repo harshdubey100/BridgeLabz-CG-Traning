@@ -1,3 +1,5 @@
+package DAY_18_Dec_2026;
+
 import java.util.*;
 
 public class question_1 {

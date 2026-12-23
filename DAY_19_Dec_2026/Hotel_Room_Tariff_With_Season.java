@@ -1,3 +1,5 @@
+package DAY_19_Dec_2026;
+
 import java.util.*;
 
 public class Hotel_Room_Tariff_With_Season {

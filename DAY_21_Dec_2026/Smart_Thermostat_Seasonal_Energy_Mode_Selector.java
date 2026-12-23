@@ -1,3 +1,5 @@
+package DAY_21_Dec_2026;
+
 import java.util.Scanner;
 
 public class Smart_Thermostat_Seasonal_Energy_Mode_Selector {

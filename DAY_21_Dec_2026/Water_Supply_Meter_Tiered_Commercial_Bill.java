@@ -1,3 +1,5 @@
+package DAY_21_Dec_2026;
+
 import java.util.Scanner;
 
 public class Water_Supply_Meter_Tiered_Commercial_Bill {

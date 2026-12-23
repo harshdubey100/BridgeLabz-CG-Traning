@@ -1,3 +1,5 @@
+package DAY_21_Dec_2026;
+
 import java.util.Scanner;
 
 public class University_Ending_Score_and_Honors_Standing_Converter {

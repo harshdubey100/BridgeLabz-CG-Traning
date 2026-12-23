@@ -1,3 +1,5 @@
+package DAY_19_Dec_2026;
+
 import java.util.Scanner;
 
 public class Quadratic_Equation_Roots_Nature_and_Value_Finder {

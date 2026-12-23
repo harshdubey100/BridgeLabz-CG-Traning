@@ -1,3 +1,5 @@
+package DAY_22_Dec_2026;
+
 import java.util.Scanner;
 
 public class Parcel_Delivery_Priority_Lane_Score_Assigner {

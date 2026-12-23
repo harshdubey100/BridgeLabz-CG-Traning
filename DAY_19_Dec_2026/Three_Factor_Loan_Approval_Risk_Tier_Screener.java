@@ -1,3 +1,5 @@
+package DAY_19_Dec_2026;
+
 import java.util.*;
 
 public class Three_Factor_Loan_Approval_Risk_Tier_Screener {

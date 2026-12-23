@@ -1,3 +1,4 @@
+package DAY_22_Dec_2026;
 
 import java.util.Scanner;
 

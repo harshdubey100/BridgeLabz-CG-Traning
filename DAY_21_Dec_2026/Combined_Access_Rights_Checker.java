@@ -1,3 +1,5 @@
+package DAY_21_Dec_2026;
+
 import java.util.Scanner;
 
 public class Combined_Access_Rights_Checker {
