@@ -14,7 +14,7 @@ On this day I solved Q-16 to Q-18
 
 16. Spiral_Clockwise_3x3_Warehouse_Shelf_Walk -> [Spiral_Clockwise_3x3_Warehouse_Shelf_Walk.java](DAY_23_Dec_2026/Spiral_Clockwise_3x3_Warehouse_Shelf_Walk.java)
 17. Grid_90_Degree_Clockwise_Floor_Plan_Rotator -> [Grid_90_Degree_Clockwise_Floor_Plan_Rotator.java](DAY_23_Dec_2026/Grid_90_Degree_Clockwise_Floor_Plan_Rotator.java)
-18. Terrain_Map_Saddle_Point_Lookout_Spotter-> [DAY_23_Dec_2026.Grid_90_Degree_Clockwise_Floor_Plan_Rotator.java](DAY_23_Dec_2026/Grid_90_Degree_Clockwise_Floor_Plan_Rotator.java)
+18. Terrain_Map_Saddle_Point_Lookout_Spotter-> [Grid_90_Degree_Clockwise_Floor_Plan_Rotator.java](DAY_23_Dec_2026/Grid_90_Degree_Clockwise_Floor_Plan_Rotator.java)
 
 
 
