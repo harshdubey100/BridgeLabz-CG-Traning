@@ -6,6 +6,22 @@
 
 
 
+#### DAY : 24-12-2026
+
+All Questions are in questions-> [questions](questions) text file.
+
+On this day I solved Q-19 to Q-23
+
+19. Number Triangle Pascal Rows Builder -> [Number_Triangle_Pascal_Rows_Builder.java](DAY_24_Dec_2026/Number_Triangle_Pascal_Rows_Builder.java)
+20. Daily Profit Best Unbroken Streak Total -> [Daily_Profit_Best_Unbroken_Streak_Total.java](DAY_24_Dec_2026/Daily_Profit_Best_Unbroken_Streak_Total.java)
+21. Grid Row-Zero Cleaner (Without Chain Reaction) -> 
+22. Stock Price Single Buy-Then-Sell Best Profit -> [Stock_Price_Single_Buy_Then_Sell_Best_Profit.java](DAY_24_Dec_2026/Stock_Price_Single_Buy_Then_Sell_Best_Profit.java)
+23. Number Line Longest Consecutive Run Spotter -> [Number_Line_Longest_Consecutive_Run_Spotter.java](DAY_24_Dec_2026/Number_Line_Longest_Consecutive_Run_Spotter.java)
+
+
+
+
+
 #### DAY : 23-12-2026
 
 All Questions are in questions-> [questions](questions) text file.
