@@ -9,7 +9,7 @@ public class Terrain_Map_Saddle_Point_Lookout_Spotter {
         boolean found = false;
 
         for (int r = 0; r < row; r++) {
-            int minCol = 0;
+            int minCol = 0; // storing the index
             for (int c = 1; c < col; c++) {
                 if (grid[r][c] < grid[r][minCol]) {
                     minCol = c;
