@@ -2,6 +2,8 @@
 
 
 
+#### DAY : 29-12-2026 --- practice on bridgelabz eject platform (solved 8 mcqs, 3 conceptual, 2 coding questions)
+
 #### DAY : 28-12-2026 --- Attempted the review test by bridgelabz
 
 
